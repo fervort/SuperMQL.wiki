@@ -15,3 +15,13 @@ For example, Lets say , you want to add alias to `eval expression 'count true' o
 
 `myq add myquery <<< count obj {1} >>> === <<< eval expression 'count true' on temp query bus {1} * * >>>`
 
+> You might asking question to yourself, what is this {1} ? :+1:  Let's talk about this topic separately :) 
+
+So, once, you execute this command, it will add a new node in SuperMQL.MyQuery.xml file like this :
+
+```XML
+<Query>
+    <MyQuery>count obj {1}</MyQuery>
+    <NativeQuery>eval expression 'count true' on temp query bus {1} * *</NativeQuery>
+</Query>
+```
