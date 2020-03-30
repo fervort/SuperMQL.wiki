@@ -15,7 +15,7 @@ For example, Lets say , you want to add alias to `eval expression 'count true' o
 
 `myq add myquery <<< count obj {1} >>> === <<< eval expression 'count true' on temp query bus {1} * * >>>`
 
-> You might asking question to yourself, what is this {1} ? :+1:  Let's talk about this topic separately :) 
+> You might asking question to yourself, what is this {1} ? :+1:  Let's talk about this topic in section **What is number macro**  
 
 So, once, you execute this command, it will add a new node in SuperMQL.MyQuery.xml file like this :
 
@@ -34,3 +34,4 @@ Now, you can execute newly added my query like this :
 You have to replace number macro with value which you want to pass to native query. 
 > Note : You always have to surround number macro replaced value in double quote like "Part" . 
 
+# What is number macro 
