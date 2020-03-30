@@ -25,3 +25,12 @@ So, once, you execute this command, it will add a new node in SuperMQL.MyQuery.x
     <NativeQuery>eval expression 'count true' on temp query bus {1} * *</NativeQuery>
 </Query>
 ```
+You can also manually edit SuperMQL.MyQuery.xml file and add your own queries.
+
+Now, you can execute newly added my query like this : 
+
+`myq count obj "Part"`
+
+You have to replace number macro with value which you want to pass to native query. 
+> Note : You always have to surround number macro replaced value in double quote like "Part" . 
+
