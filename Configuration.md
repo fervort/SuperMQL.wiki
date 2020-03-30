@@ -27,15 +27,3 @@ We have implemented very basic logging (without using any logging framework). If
 
 `<EnableDebugging>yes</EnableDebugging>`
 
-
-# Complete Log file:
-Complete log file could look like this :
-
-`<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<SuperMQLConfiguration>
-  
-	 <IsConfigCreated>yes</IsConfigCreated>
-	 <EditorMode>basic</EditorMode>
-	 <EnableDebugging>yes</EnableDebugging>
-
-</SuperMQLConfiguration>`
