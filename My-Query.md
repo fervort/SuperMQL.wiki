@@ -53,3 +53,4 @@ Value "Part" will be stored in the number macro {1} and will be retrieved by nat
 1. Number macro are always start with 1 and never with 0. 
 2. While replacing number macro with actual value, it should be surrounded by double quotes. It means `myq count obj Part` is not a valid my query because Part is not surrounded by double quotes, but this is valid my query : `myq count obj "Part"` .
 
+>NOTE: There is already one `SuperMQL.MyQuery.xml` provided with download package. You can copy it in the current path and start SuperMQL to use it. If you don't know current path , just execute command `config`, it will show you current path of the SuperMQL. 
