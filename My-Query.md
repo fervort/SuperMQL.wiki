@@ -35,3 +35,21 @@ You have to replace number macro with value which you want to pass to native que
 > Note : You always have to surround number macro replaced value in double quote like "Part" . 
 
 # What is number macro 
+
+Number macros are like variables, which catch the values from My query and pass it to the native query. 
+
+For example, in above example our MyQuery was : `count obj {1}`
+and native query was : `eval expression 'count true' on temp query bus {1} * *`
+
+when you will execute my query like this: `myq count obj "Part"`
+
+Value "Part" will be stored in the number macro {1} and will be retrieved by native query so, at the end query will be executed like this :
+
+`eval expression 'count true' on temp query bus Part * *`
+
+:100: 
+
+### There are 2 important things to notice: 
+1. Number macro are always start with 1 and never with 0. 
+2. While replacing number macro with actual value, it should be surrounded by double quotes. It means `myq count obj Part` is not a valid my query because Part is not surrounded by double quotes, but this is valid my query : `myq count obj "Part"` .
+
